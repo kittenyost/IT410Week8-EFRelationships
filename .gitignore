@@ -1,0 +1,15 @@
+# Build outputs
+bin/
+obj/
+
+# SQLite database files created at runtime
+*.db
+*.db-shm
+*.db-wal
+
+# .NET user secrets
+*.user
+
+# VS / Rider
+.vs/
+.idea/
